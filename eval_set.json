@@ -1,0 +1,23 @@
+[
+  {
+    "question": "0x80070005?",
+    "expected_id": "kb-08"
+  },
+  {
+    "question": "Where can employees park after 6pm on weekdays?",
+    "expected_id": "kb-01"
+  },
+  {
+    "question": "How far in advance must annual leave be requested?",
+    "expected_id": "kb-03"
+  },
+  {
+    "question": "How do I cancel my subscription?",
+    "expected_id": "kb-05"
+  },
+  {
+    "question": "Which laptop folders are included in the automatic cloud backup?",
+    "expected_id": "kb-09"
+  }
+]
+
